@@ -1,40 +1,21 @@
-## Hello 👋, I'm Brendhon
-<a href="https://linkedin.com/in/brendhon-moreira/" target="blank"><img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="https://www.linkedin.com/in/brendhon-moreira/" width="20" /></a>
+# Brendhon Moreira
 
----
-### About
+I'm a full-stack developer at Leucotron. My current work is primarily on the back end, where I build real-time chat services and voice agents with Java and Spring Boot. I also build micro frontends with React and TypeScript and have worked on applications with Angular and Next.js.
 
-* 🏫 Bachelor's Degree in Computer Engineering from **Inatel**
-* 🎓 Postgraduate Degree in Mobile Devices from **Inatel**
-* ☁️ Postgraduate Degree in Cloud Computing from **Inatel**
-* 🚀 Postgraduate Degree in Front-End Engineering from **FIAP**
-* 💻 Software Developer focused on Front-end Architecture, Micro Frontends, Cloud Solutions and scalable web applications
+I use Claude Code to explore architecture decisions and define acceptance criteria.
 
-I enjoy building modern web applications with a strong focus on maintainability, performance and user experience.
+## Selected projects
 
-Over the years, I've worked with technologies such as React, Angular, Next.js, TypeScript, Node.js and Google Cloud Platform, while also expanding my knowledge in software architecture, CI/CD, Design Systems and Micro Frontends.
+| Project | What I built |
+| --- | --- |
+| [Poente](https://github.com/Brendhon/Poente) | A trip planner with an AI assistant that proposes itinerary changes for users to review. React and TypeScript on the web, Java and Spring Boot on the back end, and ArchUnit tests for module boundaries. |
+| [Bytebank Pro](https://github.com/Brendhon/bytebank-pro) · [API](https://github.com/Brendhon/bytebank-api) | Angular micro frontends with Module Federation, backed by a GraphQL API with Node.js, Apollo Server and MongoDB. |
+| [Bytebank](https://github.com/Brendhon/Bytebank) | A personal finance dashboard built with Next.js, with reusable components documented in Storybook. |
 
-Currently, I'm focused on creating scalable solutions and continuously improving my software engineering skills.
+## Education
 
----
+- Postgraduate specialization in Front-end Engineering, FIAP
+- Postgraduate degree in Mobile Application Development and Cloud Computing, Inatel
+- Bachelor's degree in Computer Engineering, Inatel
 
-### Expertise
-
-- Front-end Architecture
-- Micro Frontends
-- React & Angular
-- TypeScript
-- Design Systems
-- Node.js & NestJS
-- Google Cloud Platform (GCP)
-- Docker
-- CI/CD
-- Software Engineering
-
----
-
-### Github Statistics
-<p align="left">
-<!--   <img src="https://github-readme-stats.vercel.app/api?username=brendhon&show_icons=true&theme=darcula" alt="Brendhon github stats" width="400"/>  -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brendhon&exclude_repo=ExerciciosM109&langs_count=7&layout=compact&hide=objective-c&theme=darcula" alt="Top Langs" width="330"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/brendhon-moreira)
